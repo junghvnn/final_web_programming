@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Paradise of Rumors · 소문의 낙원 AKMU Pop-up Store</title>
+  <!-- 포스터 스타일시트 연결 -->
+  <link rel="stylesheet" href="style.css?v=1209g">
+</head>
+<body>
+  <!-- 배경 종이: 창 전체를 덮는 배경 이미지 -->
+  <div class="paper paper-a"></div>
+
+  <!-- 포스터 본문: 1440×760 크기의 화면 (script.js가 창 크기에 맞게 확대·축소) -->
+  <main class="poster">
+
+    <!-- 위 가운데: 부제와 제목 -->
+    <p class="subtitle">AKMU&nbsp;&nbsp;Pop-up Store</p>
+    <h1 class="title">Paradise of&nbsp;&nbsp;Rumors</h1>
+
+    <!-- 왼쪽 정보: 일시 (책이 열리면 .is-book-open으로 작아짐) -->
+    <section class="side side-left">
+      <p class="side-big">Jan. 08 <small>to</small> 31</p>
+      <p class="side-mono">Date | 2027.01.08 FRI – 01.31 SUN</p>
+      <p class="side-mono">Time | 11:00 – 20:00 (Last entry 19:30)</p>
+      <p class="side-ko">매주 월요일 휴무</p>
+    </section>
+
+    <!-- 오른쪽 정보: 장소·입장료·참여 방법 (책이 열리면 작아짐) -->
+    <section class="side side-right">
+      <p class="side-big">Seongsu, Seoul</p>
+      <div class="side-lines">
+        <p>Place | 서울 성동구 성수동, 낙원창고 1F</p>
+        <p>Admission | ₩5,000 per person</p>
+        <p class="side-ko">사전 예약 · 현장 대기 입장</p>
+      </div>
+    </section>
+
+    <!-- 책 영역: 클릭과 마우스 이탈을 감지하는 상자 -->
+    <div class="book-zone">
+      <!-- 책 본체: data-page에 지금 넘어간 장 수를 기록 -->
+      <div class="book" data-page="0">
+
+        <!-- 첫째 장: 앞면 = 앞표지, 뒷면 = 1쪽 -->
+        <div class="leaf">
+          <div class="face front cover">
+            <img class="cover-img" src="cover.jpg" alt="소문의 낙원 표지">
+          </div>
+          <div class="face back page page-left">
+            <img class="photo" src="p1.jpg" alt="" style="left:-369.375px; top:0; width:859.688px; height:480.469px;">
+            <p class="story story-1">한 나그네가 있었어요.<br>
+              그는 그를 찾아 길을 나섰지만,<br>
+              어디서 잃어버렸는지도 모른 채 오래 걷기만 했지요.<br>
+              신발 밑창은 닳고 기침은 깊어졌는데, 곁에는 아무도 없었어요.<br><br>
+              어른이 된다는 건 아파도 아프다고 말할 사람이 없다는 뜻이라는 걸,<br>
+              나그네는 그즈음에야 알았답니다.</p>
+          </div>
+        </div>
+
+        <!-- 둘째 장: 앞면 = 2쪽, 뒷면 = 3쪽 -->
+        <div class="leaf">
+          <div class="face front page page-right">
+            <img class="photo" src="p2.jpg" alt="" style="left:-234.375px; top:-0.469px; width:857.344px; height:480.469px;">
+            <p class="story story-2">나그네는 이상한 소문을 들었어요.<br>
+              길 끝 어딘가에, 지친 사람이면<br>
+              누구나 쉬어 갈 수 있는 낙원이 있다고요.<br><br>
+              가 봤다는 사람은 아무도 없었고,<br>
+              다들 그 낙원을 찾아 헤매기만 했어요<br>
+              나그네는 그런 낙원이 어디 있냐며 고개를 저었지만,<br>
+              그날 밤 그 소문을 주머니 깊숙이 넣어 두었어요.</p>
+          </div>
+          <div class="face back page page-left">
+            <img class="photo" src="p3.jpg" alt="" style="left:-180px; top:0; width:857.344px; height:480px;">
+            <p class="story story-3">다음 날 아침, 나그네는 소문 하나만 품고 다시 길을 나섰어요.<br>
+              길은 소문보다 훨씬 멀고 차가워서,<br>
+              걸음마다 의심이 발목을 붙잡았지요.<br><br>
+              '정말 있기는 한 걸까?'<br>
+              그래도 나그네는 멈추지 않았어요.<br>
+              믿어서 걷는 게 아니라, 걷다 보면 믿게 될지도 모른다고 생각했거든요.</p>
+          </div>
+        </div>
+
+        <!-- 셋째 장: 앞면 = 4쪽, 뒷면 = 5쪽 -->
+        <div class="leaf">
+          <div class="face front page page-right">
+            <img class="photo" src="p4-night.jpg" alt="" style="left:-466px; top:-89px; width:1011px; height:568.4px;">
+            <p class="story story-4">나그네는 걷고 또 걸었어요.<br>
+              해가 지고 눈이 내려도,<br>
+              발자국 위로 다시 발자국을 찍으며 끝없이 걸었지요.<br><br>
+              그러다 아무것도 없는 들판 한가운데서,<br>
+              뜬금없이 불 켜진 집 한 채를 발견했어요.<br>
+              '이런 곳에 웬 집이람?'<br>
+              나그네는 홀린 듯 그 불빛을 향해 걸어갔어요.</p>
+          </div>
+          <div class="face back page page-left no-shade">
+            <img class="photo" src="p5.jpg" alt="" style="left:0; top:0; width:360px; height:480px;">
+            <p class="story story-5">문을 열어 준 샘터장은 아무것도 묻지 않고 의자부터 내주었지요.<br>
+              곧 따뜻한 수프 한 그릇이 나그네 앞에 놓였어요.<br><br>
+              황금 문도 눈부신 기적도 없었지만, 나그네는 그제야 알았어요.<br>
+              지친 마음이 쉬어 가는 이곳이 바로 소문의 낙원이라는 걸요.</p>
+          </div>
+        </div>
+
+        <!-- 넷째 장: 앞면 = 6쪽, 뒷면 = 뒤표지 -->
+        <div class="leaf">
+          <div class="face front page page-right">
+            <img class="photo" src="p1.jpg" alt="" style="left:-369.375px; top:0; width:859.688px; height:480.469px;">
+            <img class="photo" src="p6-group-a.jpg" alt="" style="left:-41px; top:235px; width:443px; height:249px;">
+            <img class="photo" src="p6-group-b.jpg" alt="" style="left:-29px; top:1px; width:419px; height:234px;">
+            <p class="story story-6">낙원이 정말 있느냐고 묻는다면, 우리는 이렇게 대답할래요.<br>
+              믿고 걸어온 사람의 길 위에는 언제나 있었다고요.<br><br>
+              샘터장이 빈 의자 하나와 따뜻한 한 그릇을 준비해 두었어요.<br>
+              잠시 쉬었다가, 다시 걸어갈 힘을 얻어 가세요.<br>
+              소문의 낙원에서 기다릴게요.</p>
+          </div>
+          <div class="face back cover back-cover">
+            <img class="cover-img" src="back-cover.jpg" alt="">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 책이 닫혀 있을 때만 보이는 안내 문구 -->
+    <p class="hint"><span>click to open</span></p>
+
+    <!-- 아래 크레딧: 초대 문구 / 후원 / 문의 -->
+    <footer class="credits">
+      <p class="credit credit-left">Rumor has it there's a paradise at the end of the road.<br>Come as you are tired, restless, lonely, or simply curious.<br>No questions asked, no reasons needed.<br>We'll keep a chair empty and the soup warm.</p>
+      <p class="credit credit-center"><span class="madi">Supported by </span>영감의 샘터</p>
+      <p class="credit credit-right">Contact. Instagram<br>@paradiseofrumors_official</p>
+    </footer>
+  </main>
+
+  <!-- jQuery 라이브러리와 인터랙션 스크립트 -->
+  <script src="jquery-3.7.1.min.js"></script>
+  <script src="script.js?v=1209g"></script>
+</body>
+</html>
